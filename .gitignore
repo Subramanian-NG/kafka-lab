@@ -1,0 +1,21 @@
+# Compiled Java output
+out/
+*.class
+
+# Logs and runtime output
+*.log
+logs/
+
+# Local Kafka data, if created inside this project
+kraft-combined-logs/
+kafka-logs/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Java tooling
+.classpath
+.project
+.settings/
+
